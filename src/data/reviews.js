@@ -17,4 +17,16 @@ export const reviews = [
     translations: { fr: { role: 'Client particulier', quote: 'Il prend des engagements clairs et fournit une finition de qualité.' } },
     date: '2026-10-14', dateLabel: '14/10/2026', rating: 5, tone: 'sage',
   },
+  {
+    initials: 'HS', name: 'Hans Sterckx', role: 'Particuliere klant',
+    quote: 'Top service en kwaliteit, optijd en vriendelijk. Bedankt!!',
+    translations: { fr: { role: 'Client particulier', quote: 'Service et qualité au top, ponctuel et sympathique. Merci !!' } },
+    date: '2026-10-30', dateLabel: '30/10/2026', rating: 5, tone: 'cognac',
+  },
+  {
+    initials: 'P', name: 'Pascal', role: 'Particuliere klant',
+    quote: 'Wij zijn zeer tevreden over het werk van Thomas en zijn collega. Ondanks dat het een groot en zwaar meubel was, hebben zij dit met kennis en geduld geklaard! Alles proper achtergelaten en geen verrassingen (vaste afgesproken prijs). Fijne mensen, dikke aanrader!',
+    translations: { fr: { role: 'Client particulier', quote: 'Nous sommes très satisfaits du travail de Thomas et de son collègue. Malgré le fait qu’il s’agissait d’un meuble grand et lourd, ils ont accompli ce travail avec compétence et patience ! Tout a été laissé proprement et il n’y a eu aucune surprise (prix fixe convenu). Des personnes formidables, vivement recommandées !' } },
+    date: '2026-10-30', dateLabel: '30/10/2026', rating: 5, tone: 'green',
+  },
 ];
