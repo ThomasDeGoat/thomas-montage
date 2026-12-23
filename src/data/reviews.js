@@ -29,4 +29,17 @@ export const reviews = [
     translations: { fr: { role: 'Client particulier', quote: 'Nous sommes très satisfaits du travail de Thomas et de son collègue. Malgré le fait qu’il s’agissait d’un meuble grand et lourd, ils ont accompli ce travail avec compétence et patience ! Tout a été laissé proprement et il n’y a eu aucune surprise (prix fixe convenu). Des personnes formidables, vivement recommandées !' } },
     date: '2026-10-30', dateLabel: '30/10/2026', rating: 5, tone: 'green',
   },
+  {
+    initials: 'K', name: 'Karamaty', role: 'Klant',
+    quote: 'Thomas, zoals ik je tijdens ons eerste telefoongesprek al vertelde, had ik meteen een goed gevoel bij jou. Onze persoonlijke ontmoeting heeft dat alleen maar bevestigd! Hartelijk bedankt voor je stiptheid, technische vakkennis en vriendelijke houding!',
+    translationNote: 'Vertaald uit het Engels',
+    translations: {
+      fr: {
+        role: 'Client',
+        quote: 'Thomas, comme je vous l’ai dit lors de notre premier échange téléphonique, j’ai tout de suite eu une très bonne impression. Notre rencontre en personne n’a fait que la confirmer ! Un grand merci pour votre ponctualité, votre expertise technique et votre gentillesse !',
+        translationNote: 'Traduit de l’anglais',
+      },
+    },
+    rating: 5, tone: 'sage',
+  },
 ];
